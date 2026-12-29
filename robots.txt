@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+# [PLACEHOLDER] use your real domain
+Sitemap: https://www.ranamovers.pk/sitemap.xml

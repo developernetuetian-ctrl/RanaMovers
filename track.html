@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-title-key="title_track">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track Your Shipment | Rana Movers Lahore</title>
+<meta name="description" content="Track your move with Rana Movers. Enter your booking reference and phone number to see Confirmed, Packing, In Transit and Delivered updates with timestamps.">
+<link rel="canonical" href="https://www.ranamovers.pk/track.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Rana Movers">
+<meta property="og:title" content="Track Your Move: Rana Movers">
+<meta property="og:description" content="Live status for your booking: Confirmed, Packing, In Transit, Delivered.">
+<meta property="og:url" content="https://www.ranamovers.pk/track.html">
+<meta property="og:image" content="https://www.ranamovers.pk/og-image.jpg">
+<meta name="theme-color" content="#070E1B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<script>try{var l=localStorage.getItem('rm_lang')==='en'?'en':'ur';document.documentElement.lang=l;document.documentElement.dir=l==='ur'?'rtl':'ltr';}catch(e){}document.documentElement.classList.add('js');</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero on-dark">
+  <div class="container-x">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="n_home">Home</a> / <span data-i18n="n_track">Track</span></nav>
+    <h1 class="h-xl mt-2" data-i18n="t_title">Track Your Shipment</h1>
+    <p class="mt-3 text-on-dark max-w-2xl" data-i18n="t_sub">Enter the booking reference you received and the phone number you booked with.</p>
+  </div>
+</section>
+<section class="section !pt-10 bg-soft">
+  <div class="container-x max-w-2xl grid gap-6">
+    <form id="track-form" class="card !p-5 sm:!p-8 grid gap-4" novalidate>
+      <label class="field"><span class="lbl" data-i18n="t_ref">Booking reference</span><input class="input ltr" name="ref" required placeholder="BK-20261128-4821" autocomplete="off" autocapitalize="characters"></label>
+      <label class="field"><span class="lbl" data-i18n="f_phone">Phone</span><input class="input" name="phone" type="tel" inputmode="tel" required placeholder="03XX XXXXXXX"></label>
+      <button class="btn btn-primary btn-block" type="submit"><span data-icon="search"></span><span data-i18n="t_btn">Track Shipment</span></button>
+      <p class="form-note"><span data-i18n="t_demo">Want to try it? Use the demo booking:</span> <code class="ltr-num font-bold">BK-DEMO-1001</code> / <code class="ltr-num font-bold">03001234567</code></p>
+    </form>
+    <div id="track-result" aria-live="polite" hidden></div>
+    <p class="notice notice-warn text-sm" data-i18n="t_note">Demo note: in this version, tracking data is stored in your own browser, so it only finds bookings made on this device. A real backend would let customers check from anywhere.</p>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

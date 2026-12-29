@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin (Demo) | Rana Movers</title>
+<meta name="description" content="Demo admin panel for Rana Movers. Not for public use.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-soft">
+<div id="site-header"></div>
+<main id="main" class="min-h-[70vh]">
+<section class="section !pt-10">
+  <div class="container-x">
+    <div class="notice notice-warn mb-6"><strong>Demo only: not secure.</strong> The password is stored in main.js and data lives in this browser's localStorage. Anyone can view the source or edit the data. Use a real server-side login and database before handling real customers.</div>
+
+    <!-- LOGIN -->
+    <div id="admin-gate" class="card max-w-md mx-auto !p-8">
+      <div class="icon-bubble mx-auto" data-icon="lock"></div>
+      <h1 class="h-lg text-center mt-3">Admin login</h1>
+      <form id="admin-form" class="grid gap-4 mt-5">
+        <label class="field"><span class="lbl">Password</span><input class="input ltr" id="admin-pass" type="password" autocomplete="current-password" required></label>
+        <p class="notice notice-err" id="admin-err" role="alert" hidden></p>
+        <button class="btn btn-navy btn-block" type="submit">Sign in</button>
+        <p class="form-note text-center">Demo password is set in <code>ADMIN_PASSWORD</code> inside main.js.</p>
+      </form>
+    </div>
+
+    <!-- PANEL -->
+    <div id="admin-panel" hidden>
+      <div class="flex flex-wrap justify-between items-center gap-3 mb-6">
+        <h1 class="h-lg">Dashboard</h1>
+        <div class="flex flex-wrap gap-2">
+          <button class="btn btn-outline btn-sm" id="csv-bookings" type="button"><span data-icon="download"></span>Export bookings CSV</button>
+          <button class="btn btn-outline btn-sm" id="csv-leads" type="button"><span data-icon="download"></span>Export leads CSV</button>
+          <button class="btn btn-outline btn-sm" id="clear-demo" type="button">Clear demo data</button>
+          <button class="btn btn-navy btn-sm" id="admin-logout" type="button">Log out</button>
+        </div>
+      </div>
+      <div class="flex gap-2 mb-4" role="tablist">
+        <button class="tab-btn" role="tab" aria-selected="true" data-tab="tab-bookings" type="button">Bookings (<span id="cnt-b">0</span>)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-leads" type="button">Quote leads (<span id="cnt-l">0</span>)</button>
+      </div>
+      <div class="tab-panel" id="tab-bookings" role="tabpanel">
+        <p class="text-sm text-muted mb-3">Change the booking status, or pick a tracking stage and press Update. The customer sees the new stage with a timestamp on the Track page (same browser only in this demo).</p>
+        <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Ref / created</th><th>Customer</th><th>Service &amp; date</th><th>Route</th><th>Notes</th><th>Status</th><th>Tracking</th></tr></thead><tbody id="tb-bookings"></tbody></table></div>
+      </div>
+      <div class="tab-panel" id="tab-leads" role="tabpanel" hidden>
+        <p class="text-sm text-muted mb-3">Leads from the home quote form, estimator and contact form.</p>
+        <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Type</th><th>Name</th><th>Phone</th><th>Details</th><th>Status</th></tr></thead><tbody id="tb-leads"></tbody></table></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

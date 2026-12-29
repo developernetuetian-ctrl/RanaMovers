@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-title-key="title_est">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moving Price Estimator Lahore: Instant PKR Quote | Rana Movers</title>
+<meta name="description" content="Get an instant estimate for house or office shifting in Lahore and between cities. Choose your size, route, floors and extras, and see a PKR price range in two minutes.">
+<link rel="canonical" href="https://www.ranamovers.pk/estimator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Rana Movers">
+<meta property="og:title" content="Moving Price Estimator: Rana Movers Lahore">
+<meta property="og:description" content="See your moving cost in PKR before you call. Free, instant, no sign-up.">
+<meta property="og:url" content="https://www.ranamovers.pk/estimator.html">
+<meta property="og:image" content="https://www.ranamovers.pk/og-image.jpg">
+<meta name="theme-color" content="#070E1B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<script>try{var l=localStorage.getItem('rm_lang')==='en'?'en':'ur';document.documentElement.lang=l;document.documentElement.dir=l==='ur'?'rtl':'ltr';}catch(e){}document.documentElement.classList.add('js');</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero on-dark">
+  <div class="container-x">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="n_home">Home</a> / <span data-i18n="n_estimator">Price Estimator</span></nav>
+    <h1 class="h-xl mt-2" data-i18n="e_title">Instant Moving Price Estimator</h1>
+    <p class="mt-3 text-on-dark max-w-2xl" data-i18n="e_sub">Answer five quick questions and see a PKR price range. It is free, takes about two minutes and needs no sign-up until the end.</p>
+  </div>
+</section>
+
+<section class="section !pt-10 bg-soft">
+  <div class="container-x max-w-3xl" id="est-wrap">
+    <div class="mb-6">
+      <div class="progress" id="est-progress" role="progressbar" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" data-i18n-aria="e_progress" aria-label="Estimator progress"><i id="est-bar"></i></div>
+      <div class="step-dots" id="est-dots" aria-hidden="true">
+        <span class="on"><b data-i18n="e_s1">Property</b></span><span><b data-i18n="e_s2">Route</b></span><span><b data-i18n="e_s3">Floors</b></span><span><b data-i18n="e_s4">Extras</b></span><span><b data-i18n="e_s5">Estimate</b></span>
+      </div>
+    </div>
+
+    <form id="est-form" class="card !p-5 sm:!p-8" novalidate>
+      <!-- STEP 1 -->
+      <div class="wiz-step active">
+        <h2 class="h-lg" data-i18n="e_q1">What are you moving?</h2>
+        <div class="grid sm:grid-cols-2 gap-3 mt-5">
+          <label class="opt"><input type="radio" name="mtype" value="home"><span class="box"><span class="icon-bubble !w-10 !h-10" data-icon="home"></span><span><span data-i18n="e_home">Home / Flat</span><small data-i18n="e_home_s">Flat, portion or house</small></span></span></label>
+          <label class="opt"><input type="radio" name="mtype" value="office"><span class="box"><span class="icon-bubble !w-10 !h-10" data-icon="building"></span><span><span data-i18n="e_office">Office / Shop</span><small data-i18n="e_office_s">Office, clinic or showroom</small></span></span></label>
+        </div>
+
+        <div id="sizes-home" hidden class="mt-6">
+          <h3 class="h-md mb-3" data-i18n="e_size_home">Choose your home size</h3>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <label class="opt"><input type="radio" name="size" value="1bed"><span class="box"><span><span data-i18n="e_1bed">1 Bed Flat</span><small data-i18n="e_1bed_s">Light load, about 40–60 items</small></span></span></label>
+            <label class="opt"><input type="radio" name="size" value="2bed"><span class="box"><span><span data-i18n="e_2bed">2 Bed Flat</span><small data-i18n="e_2bed_s">Mini truck load</small></span></span></label>
+            <label class="opt"><input type="radio" name="size" value="3bed"><span class="box"><span><span data-i18n="e_3bed">3 Bed Flat</span><small data-i18n="e_3bed_s">Large truck load</small></span></span></label>
+            <label class="opt"><input type="radio" name="size" value="5marla"><span class="box"><span><span data-i18n="e_5marla">5 Marla House</span><small data-i18n="e_5marla_s">Two to three bedrooms plus lounge</small></span></span></label>
+            <label class="opt"><input type="radio" name="size" value="10marla"><span class="box"><span><span data-i18n="e_10marla">10 Marla House</span><small data-i18n="e_10marla_s">Four to five bedrooms</small></span></span></label>
+            <label class="opt"><input type="radio" name="size" value="1kanal"><span class="box"><span><span data-i18n="e_1kanal">1 Kanal House</span><small data-i18n="e_1kanal_s">Large house, multiple trucks</small></span></span></label>
+          </div>
+        </div>
+        <div id="sizes-office" hidden class="mt-6">
+          <h3 class="h-md mb-3" data-i18n="e_size_office">Choose your office size</h3>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <label class="opt"><input type="radio" name="size" value="officeS"><span class="box"><span><span data-i18n="e_offS">Small Office</span><small data-i18n="e_offS_s">Up to 8 desks</small></span></span></label>
+            <label class="opt"><input type="radio" name="size" value="officeL"><span class="box"><span><span data-i18n="e_offL">Large Office</span><small data-i18n="e_offL_s">9 or more desks, server room, files</small></span></span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="wiz-step">
+        <h2 class="h-lg" data-i18n="e_q2">Where are you moving?</h2>
+        <div class="grid sm:grid-cols-2 gap-4 mt-5">
+          <div class="grid gap-3"><h3 class="h-md" data-i18n="f_from">Moving from</h3>
+            <label class="field"><span class="lbl" data-i18n="e_city">City</span><select class="input" name="fromCity"><option value="" data-i18n="e_pick">Select city</option>
+              <option>Lahore</option><option>Islamabad</option><option>Rawalpindi</option><option>Faisalabad</option><option>Multan</option><option>Gujranwala</option><option>Sialkot</option><option>Karachi</option><option>Peshawar</option><option>Quetta</option></select></label>
+            <label class="field"><span class="lbl" data-i18n="e_area">Area / society</span><input class="input" name="fromArea" list="lhr-areas" placeholder="e.g. Johar Town" data-i18n-ph="e_area_ph"></label></div>
+          <div class="grid gap-3"><h3 class="h-md" data-i18n="f_to">Moving to</h3>
+            <label class="field"><span class="lbl" data-i18n="e_city">City</span><select class="input" name="toCity"><option value="" data-i18n="e_pick">Select city</option>
+              <option>Lahore</option><option>Islamabad</option><option>Rawalpindi</option><option>Faisalabad</option><option>Multan</option><option>Gujranwala</option><option>Sialkot</option><option>Karachi</option><option>Peshawar</option><option>Quetta</option></select></label>
+            <label class="field"><span class="lbl" data-i18n="e_area">Area / society</span><input class="input" name="toArea" list="lhr-areas" placeholder="e.g. DHA Phase 6" data-i18n-ph="e_area_ph2"></label></div>
+        </div>
+        <datalist id="lhr-areas"><option value="Dharampura"><option value="Gulberg"><option value="DHA"><option value="Johar Town"><option value="Model Town"><option value="Bahria Town"><option value="Wapda Town"><option value="Faisal Town"><option value="Garden Town"><option value="Cantt"><option value="Allama Iqbal Town"><option value="Samanabad"><option value="Iqbal Avenue"><option value="Valencia"><option value="Askari"></datalist>
+
+        <div id="local-dist" hidden class="mt-6">
+          <h3 class="h-md mb-3" data-i18n="e_dist_t">How far apart are the two addresses?</h3>
+          <div class="grid sm:grid-cols-3 gap-3">
+            <label class="opt"><input type="radio" name="localDist" value="same"><span class="box"><span><span data-i18n="e_d1">Same area</span><small data-i18n="e_d1s">Under 5 km</small></span></span></label>
+            <label class="opt"><input type="radio" name="localDist" value="city" checked><span class="box"><span><span data-i18n="e_d2">Across the city</span><small data-i18n="e_d2s">5–20 km</small></span></span></label>
+            <label class="opt"><input type="radio" name="localDist" value="far"><span class="box"><span><span data-i18n="e_d3">Far / outskirts</span><small data-i18n="e_d3s">Over 20 km</small></span></span></label>
+          </div>
+        </div>
+        <p id="inter-note" class="notice notice-warn mt-6" hidden></p>
+        <label class="field mt-6 block max-w-xs"><span class="lbl" data-i18n="f_date_opt">Preferred date (optional)</span><input class="input" type="date" name="moveDate"></label>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="wiz-step">
+        <h2 class="h-lg" data-i18n="e_q3">Floors and lift</h2>
+        <p class="text-muted mt-1" data-i18n="e_q3s">Carrying goods up stairs takes more time. Enter 0 for ground floor.</p>
+        <div class="grid sm:grid-cols-2 gap-6 mt-5">
+          <div class="grid gap-3"><h3 class="h-md" data-i18n="e_pick_addr">Pick-up address</h3>
+            <label class="field"><span class="lbl" data-i18n="e_floor">Floor number</span><input class="input" type="number" name="floorFrom" min="0" max="40" value="0" inputmode="numeric"></label>
+            <label class="field"><span class="lbl" data-i18n="e_liftq">Is there a working lift?</span><select class="input" name="liftFrom"><option value="no" data-i18n="e_nolift_o">No lift / stairs only</option><option value="yes" data-i18n="e_lift_o">Yes, lift available</option></select></label></div>
+          <div class="grid gap-3"><h3 class="h-md" data-i18n="e_drop_addr">Drop-off address</h3>
+            <label class="field"><span class="lbl" data-i18n="e_floor">Floor number</span><input class="input" type="number" name="floorTo" min="0" max="40" value="0" inputmode="numeric"></label>
+            <label class="field"><span class="lbl" data-i18n="e_liftq">Is there a working lift?</span><select class="input" name="liftTo"><option value="no" data-i18n="e_nolift_o">No lift / stairs only</option><option value="yes" data-i18n="e_lift_o">Yes, lift available</option></select></label></div>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="wiz-step">
+        <h2 class="h-lg" data-i18n="e_q4">Any extras?</h2>
+        <p class="text-muted mt-1" data-i18n="e_q4s">Tick what you need. You can skip this step.</p>
+        <div class="grid sm:grid-cols-2 gap-3 mt-5">
+          <label class="opt"><input type="checkbox" name="ex_packing"><span class="box"><span class="icon-bubble !w-10 !h-10" data-icon="box"></span><span><span data-i18n="e_x_pack">Packing service</span><small data-i18n="e_x_pack_s">We pack everything for you</small></span></span></label>
+          <label class="opt"><input type="checkbox" name="ex_dismantle"><span class="box"><span class="icon-bubble !w-10 !h-10" data-icon="tool"></span><span><span data-i18n="e_x_dis">Dismantling &amp; fitting</span><small data-i18n="e_x_dis_s">Beds, wardrobes, workstations</small></span></span></label>
+          <label class="opt"><input type="checkbox" name="ex_storage"><span class="box"><span class="icon-bubble !w-10 !h-10" data-icon="warehouse"></span><span><span data-i18n="e_x_stor">Storage</span><small data-i18n="e_x_stor_s">Secure warehouse, priced per week</small></span></span></label>
+          <label class="opt"><input type="checkbox" name="ex_insurance"><span class="box"><span class="icon-bubble !w-10 !h-10" data-icon="shield"></span><span><span data-i18n="e_x_ins">Goods insurance</span><small data-i18n="e_x_ins_s">Cover for loss or damage</small></span></span></label>
+        </div>
+        <label id="weeks-wrap" class="field mt-4 block max-w-xs" hidden><span class="lbl" data-i18n="e_weeks">How many weeks of storage?</span><input class="input" type="number" name="weeks" min="1" max="52" value="2" inputmode="numeric"></label>
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="wiz-step" id="est-step5">
+        <h2 class="h-lg" data-i18n="e_q5">Your estimate</h2>
+        <div class="price-box mt-5">
+          <div class="text-sm text-on-dark" data-i18n="e_range_lbl">Estimated price range</div>
+          <div class="amt mt-1" id="est-amt" aria-live="polite">PKR 0</div>
+          <div class="mt-2 text-sm text-on-dark font-semibold" data-i18n="e_est_only">Estimate only. Final price after free survey.</div>
+        </div>
+        <ul class="mt-5 grid gap-2 text-sm" id="est-sum" style="list-style:none;padding:0"></ul>
+        <hr class="my-6 border-[var(--line)]">
+        <h3 class="h-md" data-i18n="e_send_t">Send this estimate to our team on WhatsApp</h3>
+        <p class="text-sm text-muted mt-1" data-i18n="e_send_s">We'll confirm the price and book a free survey. No obligation.</p>
+        <div id="est-send" class="grid sm:grid-cols-2 gap-3 mt-4">
+          <label class="field"><span class="lbl" data-i18n="f_name">Full name</span><input class="input" name="cname" required autocomplete="name"></label>
+          <label class="field"><span class="lbl" data-i18n="f_phone">Phone</span><input class="input" name="cphone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+        </div>
+        <button type="button" id="est-send-btn" class="btn btn-wa btn-block mt-4"><span data-icon="whatsapp"></span><span data-i18n="e_send_btn">Send my estimate on WhatsApp</span></button>
+        <div id="est-sent" class="mt-4" hidden></div>
+        <p class="form-note mt-3" data-i18n="e_disclaimer">Rates assume normal access for a truck. Rare items such as pianos, safes or very narrow staircases may add to the price. The estimate is not a binding quote.</p>
+      </div>
+
+      <p class="notice notice-err mt-5" id="est-err" role="alert" hidden></p>
+      <div class="flex justify-between gap-3 mt-7">
+        <button type="button" class="btn btn-outline" id="est-back" hidden><span class="flip ico" data-icon="arrow-back"></span> <span data-i18n="btn_back">Back</span></button>
+        <button type="button" class="btn btn-primary ms-auto" id="est-next"><span data-i18n="btn_next">Next</span> <span class="flip ico" data-icon="arrow"></span></button>
+      </div>
+    </form>
+    <p class="text-center text-sm text-muted mt-5"><span data-i18n="e_prefer">Prefer to talk?</span> <a class="font-bold underline" href="tel:+923044332105">+92 304 4332105</a></p>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
